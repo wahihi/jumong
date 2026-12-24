@@ -1,6 +1,6 @@
 # 주몽 (Jumong)
 
-**활과 택견으로 부여를 탈출해 고구려를 세우는 2D 액션 게임**
+**활과 수박(手搏)으로 부여를 탈출해 고구려를 세우는 2D 액션 게임**
 
 알에서 태어난 활잡이 소년 주몽이 시기하는 왕자들을 피해 강을 건너고, 동료를 모아 나라를 세웁니다.
 고구려 건국 신화를 바탕으로 한 옆으로 나아가는 액션(벨트스크롤) 게임이며, 한 사람이 만들고 있습니다.
@@ -9,7 +9,7 @@
 
 ## 어떤 게임인가요?
 
-- **택견으로 싸웁니다.** 곁차기, 낚시걸이, 딴죽으로 이어지는 연속 기술과 던지기, 돌개차기
+- **수박(手搏)으로 싸웁니다.** 곁차기, 낚시걸이, 딴죽으로 이어지는 연속 기술과 던지기, 돌개차기
 - **적마다 푸는 법이 다릅니다.** 방법은 알려 주지 않습니다. 눈치로 찾아보세요.
 - **활, 돌, 나무를 씁니다.** 길에서 줍고, 당기고, 던지고, 부러뜨립니다.
 - **말을 타고 쫓기며 싸웁니다.** 숲길 추격전에서 추격대장을 말에서 떨어뜨리세요.
@@ -52,6 +52,6 @@
 
 ---
 
-**English:** *Jumong* is a 2D side-scrolling action game based on the founding myth of Goguryeo, an ancient Korean kingdom. Fight with taekkyeon kicks, a bow, and whatever you can pick up off the road. It is made by a solo developer and is in early testing (Windows, Korean only for now).
+**English:** *Jumong* is a 2D side-scrolling action game based on the founding myth of Goguryeo, an ancient Korean kingdom. Fight with *subak* (手搏) kicks, a bow, and whatever you can pick up off the road. It is made by a solo developer and is in early testing (Windows, Korean only for now).
 
-**日本語:** 『朱蒙(チュモン)』は、高句麗の建国神話をもとにした2D横スクロールアクションゲームです。テッキョンの蹴り技と弓で戦います。個人開発中のテスト版です(Windows、現在は韓国語のみ)。
+**日本語:** 『朱蒙(チュモン)』は、高句麗の建国神話をもとにした2D横スクロールアクションゲームです。手搏(スバク)の蹴り技と弓で戦います。個人開発中のテスト版です(Windows、現在は韓国語のみ)。
